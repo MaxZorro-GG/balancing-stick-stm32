@@ -22,7 +22,7 @@
 | | | |
 |---|---|---|
 | ![3D-пропелер на моторі](media/stick_prop_3d.jpg) | ![NUCLEO і Power Hub](media/stick_nucleo_pdb.jpg) | ![Батарея 3S збоку](media/stick_battery_side.jpg) |
-| ![Нижня частина з опорою](media/stick_bottom.jpg) | ![ICM45686 на палці](media/icm45686_on_stick.jpg) | |
+| ![Нижня частина з опорою](media/stick_bottom.jpg) | | |
 
 ## Як працює прошивка
 
