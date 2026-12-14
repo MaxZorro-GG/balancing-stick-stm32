@@ -45,6 +45,14 @@
 | TILT_BOOST_START / GAIN | 20° / 3.0 |
 | PWM_SPAN / PWM_DB | 350 мкс / 60 мкс |
 
+## Налаштування ESC (BLHeliSuite)
+
+ESC перепрошито в режим 3D через BLHeliSuite (Arduino UNO як 4way-інтерфейс): Motor Direction змінено з Normal на Bidirectional, діапазон PPM розширено до 1000–2000 мкс з центром 1500 мкс (стоп мотора).
+
+| До | Після (3D) |
+|---|---|
+| ![BLHeliSuite до](media/blheli_before.png) | ![BLHeliSuite після](media/blheli_after_3d.png) |
+
 ## Розв'язані інженерні задачі
 
 1. **Одна тяга в обидва боки.** Звичайний пропелер у реверсі тягне значно слабше, тому обрано 3D-режим ESC і симетричний 3D-пропелер.
